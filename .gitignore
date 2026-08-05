@@ -1,0 +1,22 @@
+# React Frontend
+SalesSavvyFrontEnd/node_modules/
+SalesSavvyFrontEnd/dist/
+SalesSavvyFrontEnd/build/
+SalesSavvyFrontEnd/.env
+
+# Spring Boot Backend
+SalesSavvyBackEnd/target/
+SalesSavvyBackEnd/.env
+
+# Java
+*.class
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
